@@ -182,19 +182,6 @@
     "imagen": "imagenes/gama1.jpg"
   },
   {
-    "id": 17,
-    "titulo": "El Ajedrez llega a los recreos",
-    "parrafo": "Disfruta de los recreos jugando con tus compañeros, rétalos, conoce a nuevos rivales y pon a prueba tu estrategia. No importa tu nivel, ¡lo importante es participar y divertirse!",
-    "tipo": "General",
-    "fecha": "30/11/2026",
-    "hora": "11:30-12:00",
-    "lugar": "Sala de visitas - todos los días",
-    "dirigido": "Todo la comunidad educativa",
-    "ultimaHora": "",
-    "masInfo": "Infórmate en SECRETARÍA",
-    "imagen": "imagenes/aula-djaque.jpg"
-  },
-  {
     "id": 20,
     "titulo": "Exámenes AUTOMOCIÓN A DISTANCIA - Convocatoria Diciembre 2026",
     "parrafo": "Se convoca al alumnado de 1º y 2º de Automoción a distancia para realizar los exámenes de esta convocatoria. Días 30-nov. y 1-dic.",
@@ -206,6 +193,19 @@
     "ultimaHora": "",
     "masInfo": "",
     "imagen": "imagenes/online-dic26.jpg"
+  },
+  {
+    "id": 17,
+    "titulo": "El Ajedrez llega a los recreos",
+    "parrafo": "Disfruta de los recreos jugando con tus compañeros, rétalos, conoce a nuevos rivales y pon a prueba tu estrategia. No importa tu nivel, ¡lo importante es participar y divertirse!",
+    "tipo": "General",
+    "fecha": "03/12/2026",
+    "hora": "11:30-12:00",
+    "lugar": "Sala de visitas - todos los días",
+    "dirigido": "Todo la comunidad educativa",
+    "ultimaHora": "",
+    "masInfo": "Infórmate en SECRETARÍA",
+    "imagen": "imagenes/aula-djaque.jpg"
   },
   {
     "id": 18,
