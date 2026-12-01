@@ -195,6 +195,19 @@
     "imagen": "imagenes/online-dic26.jpg"
   },
   {
+    "id": 21,
+    "titulo": "Haz carrera universitaria con la UCAV (Universidad Católica de Ávila)",
+    "parrafo": "Nos visita D. Ramón Velasco Porras, profesor e investigador y D. Conrado Fernández González, director de proyecto y jefe de equipo de UCAV Racing.",
+    "tipo": "Jornada",
+    "fecha": "02/12/2026",
+    "hora": "9:00",
+    "lugar": "Salón de actos",
+    "dirigido": "Alumnado de Grado Superior",
+    "ultimaHora": "",
+    "masInfo": "",
+    "imagen": "imagenes/ucav.jpg"
+  },
+  {
     "id": 17,
     "titulo": "El Ajedrez llega a los recreos",
     "parrafo": "Disfruta de los recreos jugando con tus compañeros, rétalos, conoce a nuevos rivales y pon a prueba tu estrategia. No importa tu nivel, ¡lo importante es participar y divertirse!",
