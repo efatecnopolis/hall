@@ -208,6 +208,19 @@
     "imagen": "imagenes/ucav.jpg"
   },
   {
+    "id": 22,
+    "titulo": "XIV JORNADAS AGRÍCOLAS DE EFA CAMPOMAR",
+    "parrafo": "En esta decimocuarta edición contaremos con dos ponencias de primer nivel a cargo de destacados expertos como D. Manuel Ignacio Cárdenas Ramírez, gerente de QUIVER IBÉRICA, SL, y D. José Manuel Torres Nieto, director de INTECNATUR.",
+    "tipo": "Jornada",
+    "fecha": "02/12/2026",
+    "hora": "10:30",
+    "lugar": "Salón de actos",
+    "dirigido": "Alumnado de grado SUPERIOR y MEDIO, rama AGRICULTURA",
+    "ultimaHora": "",
+    "masInfo": "",
+    "imagen": "imagenes/logo-efacampomar---jornadas.jpg"
+  },
+  {
     "id": 17,
     "titulo": "El Ajedrez llega a los recreos",
     "parrafo": "Disfruta de los recreos jugando con tus compañeros, rétalos, conoce a nuevos rivales y pon a prueba tu estrategia. No importa tu nivel, ¡lo importante es participar y divertirse!",
