@@ -258,5 +258,18 @@
     "ultimaHora": "",
     "masInfo": "Infórmate en SECRETARÍA",
     "imagen": "imagenes/aula-djaque.jpg"
+  },
+  {
+    "id": 24,
+    "titulo": "FIESTA DE NAVIDAD DE LA FAMILIA EFA CAMPOMAR",
+    "parrafo": "Como todos los años, únete a compartir la Navidad con nosotros en EFA Campomar.",
+    "tipo": "Evento",
+    "fecha": "18/12/2026",
+    "hora": "18:00",
+    "lugar": "Patio",
+    "dirigido": "Toda la comunidad educativa de EFA CAMPOMAR",
+    "ultimaHora": "",
+    "masInfo": "",
+    "imagen": "imagenes/fiesta-navidad-2026.jpeg"
   }
 ]
