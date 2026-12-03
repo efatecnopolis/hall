@@ -221,6 +221,19 @@
     "imagen": "imagenes/logo-efacampomar---jornadas.jpg"
   },
   {
+    "id": 23,
+    "titulo": "I JORNADAS DE CALIDAD Y SEGURIDAD ALIMENTARIA EN EL SECTOR AGROINDUSTRIAL  EN EFA CAMPOMAR",
+    "parrafo": "Conoce los retos y oportunidades de la seguridad alimentaria en el sector agroindustrial de la mano de EFA CAMPOMAR, JUNTA DE ANDALUCÍA, JUMADI y LUXEAPERS.",
+    "tipo": "Jornada",
+    "fecha": "03/12/2026",
+    "hora": "8:30",
+    "lugar": "Salón de actos",
+    "dirigido": "Alumnado de 2º de PAISAJISMO Y MEDIO RURAL, PROCESOS Y CALIDAD y PRODUCCIÓN  AGRO ECOLÓGCIA",
+    "ultimaHora": "",
+    "masInfo": "",
+    "imagen": "imagenes/cartel-de-jornadas-agroindustriales.jpg"
+  },
+  {
     "id": 17,
     "titulo": "El Ajedrez llega a los recreos",
     "parrafo": "Disfruta de los recreos jugando con tus compañeros, rétalos, conoce a nuevos rivales y pon a prueba tu estrategia. No importa tu nivel, ¡lo importante es participar y divertirse!",
